@@ -20,6 +20,8 @@ The chat you talk to is the lead. It plans with you, and it alone pushes, publis
 | `how-we-work` | The workflow, step by step | own |
 | `ketchup` | Where everything stands and what waits for you | rewritten from pstack |
 | `send-when-checked` | A message or comment from draft to sent, with a fresh check in between | own |
+| `long-run` | A long job that goes on when the chat or the editor closes (Linux with systemd) | own |
+| `next-chat` | Closing a chat so that the next one can go on without it | own |
 | `correct` | Making a repeated mistake impossible | pstack |
 | `principle-attack-the-premise` | Two fixes failed on the same gate | pstack |
 | `diagnosing-bugs` | A failure whose cause is not proven | mattpocock/skills |
